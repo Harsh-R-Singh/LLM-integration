@@ -2,7 +2,6 @@ from fastapi import FastAPI, Depends, HTTPException, Header
 import ollama
 import os
 from dotenv import load_dotenv
-
 load_dotenv()
 
 API_KEY_CREDITS = {os.getenv("API_KEY"): 5}
